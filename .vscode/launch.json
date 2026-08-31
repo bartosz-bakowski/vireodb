@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug manual_buffer",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/manual_buffer",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "build manual_buffer",
+      "env": { "ASAN_OPTIONS": "abort_on_error=1" }
+    }
+  ]
+}
